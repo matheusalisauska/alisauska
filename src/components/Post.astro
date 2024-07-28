@@ -1,0 +1,33 @@
+---
+import ArrowRight from '@/images/icons/arrow-right.svg';
+import Image from 'astro/components/Image.astro';
+
+interface Props {
+  title: string;
+  description: string;
+  url: string;
+  index: number;
+}
+
+const { title, description, url, index } = Astro.props;
+---
+
+<div
+  class="hover:bg-neutral-100 dark:hover:bg-[#242424] p-4 rounded-md border-[1px] border-neutral-200 bg-neutral-50 relative"
+>
+  <a href={url}>
+    <div class="flex items-center gap-4">
+      <h2 class="text-lg font-semibold">
+        {title}
+      </h2>
+    </div>
+    <p>{description}</p>
+    <Image
+      src={ArrowRight}
+      alt="Arrow Right"
+      width={24}
+      height={24}
+      class="absolute top-1/2 -translate-y-1/2 right-4 hover:scale-105"
+    />
+  </a>
+</div>

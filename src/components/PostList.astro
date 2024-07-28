@@ -1,0 +1,26 @@
+---
+import { getCollection } from "astro:content";
+import Post from "./Post.astro";
+
+let posts = await getCollection("posts");
+
+posts = posts.sort(
+  (a, b) =>
+    Date.parse(b.data.pubDate.toISOString()) -
+    Date.parse(a.data.pubDate.toISOString()),
+);
+---
+
+<div class="flex flex-col gap-4">
+    <h2 class="text-lg font-semibold">Latest Posts</h2>
+    <div class="flex flex-col gap-4">
+        {posts.map((post, i) => (
+            <Post
+                title={post.data.title}
+                description={post.data.description}
+                url={`/blog/${post.slug}/`}
+                index={i}
+            />
+        ))}
+    </div>
+  </div>

@@ -1,0 +1,39 @@
+---
+import '@/styles/globals.css';
+import Icons from '@/components/Icons.astro';
+import Layout from '../layouts/Layout.astro';
+import Post from '@/components/Post.astro';
+import PostList from '@/components/PostList.astro';
+---
+
+<Layout title="home | alisauska">
+  <main class="flex flex-col gap-16 text-primary">
+    <div class="flex flex-col gap-2">
+      <h1 class="font-semibold text-2xl mb-4 tracking-tighter">
+        hey, I'm Matheus Alisauska 👋
+      </h1>
+      <p class="mb-4">
+        I'm a Brazilian Frontend developer at <a
+          href="https://www.linkedin.com/company/plinenergia/"
+          target="_blank"
+          ><span class="underline font-semibold">PLIN Energia</span></a
+        >. I'm focused on learning new things and writing articles to share my
+        knowledge, especially about these technologies:
+      </p>
+      <Icons />
+    </div>
+    <div class="flex flex-col">
+      <p>
+        Check out my <a
+          href="https://github.com/seu-usuario"
+          class="font-semibold underline">GitHub</a
+        > for my projects and contributions.
+      </p>
+      <p>
+        View my <a href="/resume.pdf" class="font-semibold underline">resume</a>
+        to learn more about my experience and skills.
+      </p>
+    </div>
+    <PostList />
+  </main>
+</Layout>

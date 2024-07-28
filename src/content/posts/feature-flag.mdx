@@ -1,0 +1,26 @@
+---
+title: "How to implement feature flags in Next.js"
+pubDate: 2024-02-26
+description: "Implementing Feature Flags with Flagsmith in a Simple Way in Next.js 14"
+author: "Matheus Alisauska"
+tags: ["Feature Flags", "Next.js", "Flagsmith"]
+---
+
+In this article, I'll explain how feature flags are a crucial tool for developers and how they can reduce the risk of introducing bugs in your production project.
+
+## Introduction
+
+Feature flags are a software development tool that allows developers to enable or disable features dynamically without deploying new code. They help manage feature rollouts, perform A/B testing, and reduce the risk of introducing bugs by allowing features to be tested in production environments safely.
+
+![Feature Flag Example](src\images\icons\posts\feature-flag\feature-flag-example.jpeg)
+
+In this project, we will use [Flagsmith](https://www.flagsmith.com) as our feature flag management platform and [Next.js 14](https://nextjs.org).
+
+### Creating the Next.js Project
+
+First, in our terminal, we'll run the following command to create a new Next.js project:
+
+```bash
+npx create-next-app@latest
+```
+_**Note: Accept all the default installation recommendations to avoid any issues during our development.**_
