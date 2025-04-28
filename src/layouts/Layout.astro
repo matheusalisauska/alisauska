@@ -4,9 +4,8 @@ interface Props {
 }
 
 const { title } = Astro.props;
-
-import Header from '@/components/Header.astro';
-import { ViewTransitions } from 'astro:transitions';
+import Header from "@/components/Header.astro";
+import { ViewTransitions } from "astro:transitions";
 ---
 
 <!doctype html>
@@ -15,7 +14,7 @@ import { ViewTransitions } from 'astro:transitions';
     <meta charset="UTF-8" />
     <meta name="description" content="renanleonel" />
     <meta name="viewport" content="width=device-width" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.png" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="generator" content={Astro.generator} />
     <title>{title}</title>
     <ViewTransitions />
@@ -32,8 +31,9 @@ import { ViewTransitions } from 'astro:transitions';
         class="md:text-balance text-xs md:text-sm leading-loose text-neutral-600 dark:text-neutral-300"
       >
         built by
-        <a href="https://www.linkedin.com/in/matheusalisauska/" class="underline"
-          >matheus alisauska</a
+        <a
+          href="https://www.linkedin.com/in/matheusalisauska/"
+          class="underline">matheus alisauska</a
         >. code is available on <a
           href="https://github.com/matheusalisauska"
           class="underline">Github</a
