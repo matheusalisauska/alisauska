@@ -1,6 +1,7 @@
 ---
 import ArrowRight from "@/images/icons/arrow-right.svg";
 import Image from "astro/components/Image.astro";
+import { ArrowLeft, Link } from "lucide-react";
 
 interface Props {
   title: string;
@@ -13,21 +14,28 @@ const { title, description, url } = Astro.props;
 ---
 
 <div
-  class="hover:bg-neutral-100 dark:hover:bg-[#242424] p-4 rounded-md border-[1px] border-neutral-200 bg-neutral-50 relative"
+  class="group hover:bg-neutral-100 dark:hover:bg-[#242424] p-4 rounded-md border-[1px] border-neutral-200 bg-neutral-50/10 relative transition-colors duration-150"
 >
   <a href={url}>
     <div class="flex items-center gap-4">
-      <h2 class="text-lg font-semibold">
+      <h2
+        class="text-lg font-semibold text-black/85 group-hover:text-black transition-colors duration-150"
+      >
         {title}
       </h2>
     </div>
-    <p>{description}</p>
-    <Image
+    <p class="text-sm">{description}</p>
+    <Link
+      size={16}
+      className="absolute top-6 -translate-y-1/2 right-4 hover:scale-105"
+    />
+
+    <!-- <Image
       src={ArrowRight}
       alt="Arrow Right"
       width={24}
       height={24}
       class="absolute top-1/2 -translate-y-1/2 right-4 hover:scale-105"
-    />
+    /> -->
   </a>
 </div>

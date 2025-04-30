@@ -1,19 +1,20 @@
 ---
-import Image from 'astro/components/Image.astro';
-import icReact from '@/images/icons/react.svg';
-import icNext from '@/images/icons/next.svg';
-import icTypescript from '@/images/icons/typescript.svg';
-import icJavascript from '@/images/icons/javascript.svg';
-import icTailwind from '@/images/icons/tailwind.svg';
-import icAstro from '@/images/icons/astro.svg';
-import icCypress from '@/images/icons/cypress.svg';
-import icPlaywright from '@/images/icons/playwright.svg';
-import icPrisma from '@/images/icons/prisma.svg';
+import Image from "astro/components/Image.astro";
+import icReact from "@/images/icons/react.svg";
+import icNext from "@/images/icons/next.svg";
+import icTypescript from "@/images/icons/typescript.svg";
+import icJavascript from "@/images/icons/javascript.svg";
+import icTailwind from "@/images/icons/tailwind.svg";
+import icAstro from "@/images/icons/astro.svg";
+import icCypress from "@/images/icons/cypress.svg";
+import icPlaywright from "@/images/icons/playwright.svg";
+import icPrisma from "@/images/icons/prisma.svg";
 ---
 
 <div class="flex flex-wrap w-full items-center gap-2">
   <Image
     src={icNext}
+    title="Next.js"
     alt="Next Icon"
     width={24}
     height={24}
@@ -21,6 +22,7 @@ import icPrisma from '@/images/icons/prisma.svg';
   />
   <Image
     src={icReact}
+    title="React.js"
     alt="React Icon"
     width={32}
     height={32}
@@ -28,6 +30,7 @@ import icPrisma from '@/images/icons/prisma.svg';
   />
   <Image
     src={icAstro}
+    title="Astro.js"
     alt="Astro Icon"
     width={20}
     height={20}
@@ -35,13 +38,15 @@ import icPrisma from '@/images/icons/prisma.svg';
   />
   <Image
     src={icPrisma}
-    alt="Astro Icon"
+    title="Prisma ORM"
+    alt="Prisma Icon"
     width={32}
     height={32}
     class="hover:scale-105"
   />
   <Image
     src={icJavascript}
+    title="Javascript"
     alt="Javascript Icon"
     width={28}
     height={28}
@@ -49,6 +54,7 @@ import icPrisma from '@/images/icons/prisma.svg';
   />
   <Image
     src={icTypescript}
+    title="Typescript"
     alt="Typescript Icon"
     width={28}
     height={28}
@@ -56,6 +62,7 @@ import icPrisma from '@/images/icons/prisma.svg';
   />
   <Image
     src={icTailwind}
+    title="Tailwind CSS"
     alt="Tailwind Icon"
     width={32}
     height={32}
@@ -63,6 +70,7 @@ import icPrisma from '@/images/icons/prisma.svg';
   />
   <Image
     src={icCypress}
+    title="Cypress"
     alt="Cypress Icon"
     width={28}
     height={28}
@@ -70,6 +78,7 @@ import icPrisma from '@/images/icons/prisma.svg';
   />
   <Image
     src={icPlaywright}
+    title="Playwright"
     alt="Playwright Icon"
     width={28}
     height={28}

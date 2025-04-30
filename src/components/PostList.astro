@@ -7,20 +7,22 @@ let posts = await getCollection("posts");
 posts = posts.sort(
   (a, b) =>
     Date.parse(b.data.pubDate.toISOString()) -
-    Date.parse(a.data.pubDate.toISOString()),
+    Date.parse(a.data.pubDate.toISOString())
 );
 ---
 
 <div class="flex flex-col gap-4">
-    <h2 class="text-lg font-semibold">Latest Posts</h2>
-    <div class="flex flex-col gap-4">
-        {posts.map((post, i) => (
-            <Post
-                title={post.data.title}
-                description={post.data.description}
-                url={`/blog/${post.slug}/`}
-                index={i}
-            />
-        ))}
-    </div>
+  <h2 class="text-lg font-semibold text-black">Latest Posts</h2>
+  <div class="flex flex-col gap-4">
+    {
+      posts.map((post, i) => (
+        <Post
+          title={post.data.title}
+          description={post.data.description}
+          url={`/blog/${post.slug}/`}
+          index={i}
+        />
+      ))
+    }
   </div>
+</div>

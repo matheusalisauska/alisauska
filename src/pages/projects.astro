@@ -1,0 +1,33 @@
+---
+import Layout from "@/layouts/Layout.astro";
+import Image from "astro/components/Image.astro";
+
+import OfficeBoyLogo from "public/assets/officeboy.png";
+---
+
+<Layout title="projects | alisauska">
+  <main class="space-y-4" transition:name="projects">
+    <h1 class="text-xl font-bold text-black">Projects</h1>
+    <div class="space-y-4">
+      <div class="flex border rounded-md p-4 hover:bg-[#f5f5f5]">
+        <div class="flex flex-col gap-y-3">
+          <Image
+            src={OfficeBoyLogo}
+            alt="Office Boy"
+            class="size-8"
+            style="border-radius: 42% 58% 40% 60% / 53% 50% 50% 47%;"
+          />
+          <div>
+            <p class="text-lg font-medium text-black underline cursor-pointer">
+              Officeboy
+            </p>
+            <p class="text-sm">
+              Platform for accounting firms to request client documents with
+              deadlines and send automated WhatsApp and email reminders.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+</Layout>
