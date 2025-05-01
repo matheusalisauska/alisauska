@@ -4,7 +4,8 @@ interface Props {
 }
 
 const { title } = Astro.props;
-import Header from "@/components/Header.astro";
+import ProfileCard from "@/components/home/ProfileCard.astro";
+import Theme from "@/components/Theme.astro";
 import { ViewTransitions } from "astro:transitions";
 ---
 
@@ -12,7 +13,7 @@ import { ViewTransitions } from "astro:transitions";
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="description" content="renanleonel" />
+    <meta name="description" content="matheus-alisausk" />
     <meta name="viewport" content="width=device-width" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="generator" content={Astro.generator} />
@@ -20,25 +21,26 @@ import { ViewTransitions } from "astro:transitions";
     <ViewTransitions />
   </head>
   <body
-    class="flex flex-col justify-between items-center bg-[#fafafa] min-h-screen dark:bg-primary text-neutral-700 dark:text-neutral-200 px-4 md:p-4"
+    class="flex flex-col justify-between items-center bg-[#fafafa] min-h-screen dark:bg-[#09090b] text-black dark:text-[#s9ca3af] px-4 md:p-4"
   >
-    <Header />
-    <main class="flex-grow w-full max-w-xl lg:py-20">
+    <main class="flex flex-col flex-grow w-full max-w-xl lg:pb-12">
+      <ProfileCard />
       <slot />
     </main>
     <footer class="flex justify-between max-w-xl w-full py-4">
       <p
-        class="md:text-balance text-xs md:text-sm leading-loose text-neutral-600 dark:text-neutral-300"
+        class="md:text-balance text-xs md:text-sm leading-loose text-neutral-600 dark:text-[#9ca3af]"
       >
         built by
         <a
           href="https://www.linkedin.com/in/matheusalisauska/"
-          class="underline">matheus alisauska</a
+          class="underline dark:text-white">matheus alisauska</a
         >. code is available on <a
           href="https://github.com/matheusalisauska"
-          class="underline">Github</a
+          class="underline dark:text-white">Github</a
         >.
       </p>
+      <Theme />
     </footer>
   </body>
 </html>

@@ -1,8 +1,11 @@
 ---
 import "@/styles/globals.css";
-import Post from "@/components/Post.astro";
+import Post from "@/components/home/Post.astro";
 import Layout from "@/layouts/Layout.astro";
 import { getCollection } from "astro:content";
+import Image from "astro/components/Image.astro";
+import PostIcon from "public/assets/icons/post.svg";
+import { ArrowLeft } from "lucide-react";
 
 let posts = await getCollection("posts");
 
@@ -15,9 +18,17 @@ posts = posts.sort(
 
 <Layout title="blog | alisauska">
   <main class="space-y-4 mt-6 lg:m-0" transition:name="post">
-    <h1 class="text-xl font-bold text-black">Posts</h1>
-    <p>No posts yet. Please check back soon!</p>
-    <!-- <div class="space-y-4">
+    <a href="/" class="flex items-center gap-x-1 w-fit mb-8">
+      <ArrowLeft size={16} className="dark:text-[#9ca3af]" />
+      <p class="dark:text-[#9ca3af] hover:underline">Back to /home</p>
+    </a>
+    <div class="flex items-center gap-x-2">
+      <h2 class="text-lg font-semibold text-black dark:text-white">
+        Latest Posts
+      </h2>
+      <Image src={PostIcon} alt="Post Icon" class="size-4" />
+    </div>
+    <div class="space-y-4">
       {
         posts.map((post, i) => (
           <Post
@@ -28,6 +39,6 @@ posts = posts.sort(
           />
         ))
       }
-    </div> -->
+    </div>
   </main>
 </Layout>

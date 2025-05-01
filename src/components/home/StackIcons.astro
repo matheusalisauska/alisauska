@@ -1,0 +1,114 @@
+---
+import Image from "astro/components/Image.astro";
+import NextJs from "public/assets/icons/next.svg";
+import React from "public/assets/icons/react.svg";
+import Typescript from "public/assets/icons/typescript.svg";
+import Javascript from "public/assets/icons/javascript.svg";
+import Tailwind from "public/assets/icons/tailwind.png";
+import Cypress from "public/assets/icons/cypress.png";
+import icAstro from "@/images/icons/astro.svg";
+import Playwright from "public/assets/icons/playwright.svg";
+import icPrisma from "@/images/icons/prisma.svg";
+---
+
+<div class="flex flex-wrap w-full items-center gap-2 lg:gap-3 text-sm">
+  <div class="flex flex-row items-center gap-x-1">
+    <Image
+      src={NextJs}
+      title="Next.js"
+      alt="Next Icon"
+      width={24}
+      height={24}
+      class="brightness-100 invert dark:invert-0"
+    />
+    <p class="dark:text-white">Next.js</p>
+  </div>
+  <div class="flex flex-row items-center gap-x-1">
+    <Image
+      src={React}
+      title="Next.js"
+      alt="Next Icon"
+      width={24}
+      height={24}
+      class="brightness-100 invert dark:invert-0"
+    />
+    <p class="dark:text-white">React.js</p>
+  </div>
+  <div class="flex flex-row items-center gap-x-1">
+    <Image
+      src={icAstro}
+      title="Astro.js"
+      alt="Astro Icon"
+      width={16}
+      height={16}
+      class="brightness-0 dark:invert"
+    />
+    <p class="dark:text-white mt-0.5">Astro.js</p>
+  </div>
+  <div class="flex flex-row items-center gap-x-1">
+    <Image
+      src={icPrisma}
+      title="Prisma ORM"
+      alt="Prisma Icon"
+      width={24}
+      height={24}
+      class="brightness-0 dark:invert"
+    />
+    <p class="dark:text-white mt-0.5">Prisma</p>
+  </div>
+  <div class="flex flex-row items-center gap-x-1">
+    <Image
+      src={Javascript}
+      title="Javascript"
+      alt="Javascript Icon"
+      width={22}
+      height={22}
+      class="brightness-100 invert dark:invert-0"
+    />
+    <p class="dark:text-white mt-0.5">Javascript</p>
+  </div>
+  <div class="flex flex-row items-center gap-x-1">
+    <Image
+      src={Typescript}
+      title="Typescript"
+      alt="Typescript Icon"
+      width={22}
+      height={22}
+      class="brightness-100 invert dark:invert-0"
+    />
+    <p class="dark:text-white mt-0.5">Typescript</p>
+  </div>
+  <div class="flex flex-row gap-x-1">
+    <Image
+      src={Tailwind}
+      title="Tailwind"
+      alt="Tailwind Icon"
+      width={22}
+      height={22}
+      class="brightness-100 invert dark:invert-0"
+    />
+    <p class="dark:text-white mt-0.5">Tailwind</p>
+  </div>
+  <div class="flex flex-row gap-x-1">
+    <Image
+      src={Cypress}
+      title="Cypress"
+      alt="Cypress Icon"
+      width={22}
+      height={22}
+      class="brightness-0 dark:invert"
+    />
+    <p class="dark:text-white mt-0.5">Cypress</p>
+  </div>
+  <div class="flex flex-row gap-x-1">
+    <Image
+      src={Playwright}
+      title="Playwright"
+      alt="Playwright Icon"
+      width={24}
+      height={24}
+      class="brightness-0 dark:invert"
+    />
+    <p class="dark:text-white mt-0.5">Playwright</p>
+  </div>
+</div>

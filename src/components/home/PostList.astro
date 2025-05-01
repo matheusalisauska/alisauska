@@ -1,7 +1,8 @@
 ---
+import PostIcon from "public/assets/icons/post.svg";
 import { getCollection } from "astro:content";
 import Post from "./Post.astro";
-
+import Image from "astro/components/Image.astro";
 let posts = await getCollection("posts");
 
 posts = posts.sort(
@@ -12,7 +13,14 @@ posts = posts.sort(
 ---
 
 <div class="flex flex-col gap-4">
-  <h2 class="text-lg font-semibold text-black">Latest Posts</h2>
+  <div class="flex items-center gap-x-2">
+    <a href="/blog">
+      <h2 class="text-lg font-semibold underline text-black dark:text-white">
+        Latest Posts
+      </h2>
+    </a>
+    <Image src={PostIcon} alt="Post Icon" class="size-4" />
+  </div>
   <div class="flex flex-col gap-4">
     {
       posts.map((post, i) => (

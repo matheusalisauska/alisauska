@@ -9,7 +9,7 @@ export default {
         primary: '#101010',
       },
       textColor: {
-        primary: '#52525b',
+        primary: '#000000',
       },
       animation: {
         pulse: 'pulse 1s linear infinite',
