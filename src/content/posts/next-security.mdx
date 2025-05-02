@@ -15,7 +15,7 @@ Let's talk about why your Next.js project might not be as secure as it looks (an
 ## 1. Data fetching with server actions
 
 When working with Next.js, it’s crucial to understand how to properly use Server Actions.
-**Server Actions** are primarily designed for **mutations**, not for _data fetching_. However, many developers may not realize that when you create a Server Action, it automatically generates an endpoint — very similar to an API Route.s
+**Server Actions** are primarily designed for **mutations**, not for _data fetching_. However, many developers may not realize that when you create a Server Action, it automatically generates an endpoint — very similar to an API Routes
 
 Here’s the catch: this endpoint isn't private. It can be accessed by any user interacting with your system, unless proper precautions are taken.
 If you're using Server Actions without strict access control, you might unintentionally expose sensitive operations or data.
@@ -64,6 +64,8 @@ Always validate data on the server side. The client can easily manipulate reques
 - **Use UUIDs for User IDs**
 Switch from incremental IDs to UUIDs to make it harder for attackers to guess or manipulate user data.
 
+- **Understand How Server Actions Behave**
+Use server actions appropriately, prefer them for mutations (e.g., creating, updating, or deleting data) rather than for fetching data. This helps maintain a clear separation of concerns and avoids unnecessary data exposure.
 ---
 
 ## 2. Insecure Route Handlers
