@@ -2,14 +2,16 @@
 import { getCollection } from "astro:content";
 import Image from "astro/components/Image.astro";
 import Laptop from "public/assets/icons/laptop.svg";
-import { Link } from "lucide-react";
 import OfficeBoyIcon from "public/assets/icons/officeboy.png";
+import Favicon from "public/favicon.svg";
+import ZapStickersIcon from "public/assets/icons/zapstickers.png";
+
 let posts = await getCollection("posts");
 
 posts = posts.sort(
   (a, b) =>
     Date.parse(b.data.pubDate.toISOString()) -
-    Date.parse(a.data.pubDate.toISOString())
+    Date.parse(a.data.pubDate.toISOString()),
 );
 ---
 
@@ -21,6 +23,63 @@ posts = posts.sort(
     <Image src={Laptop} alt="Post Icon" class="size-5" />
   </div>
   <div class="flex flex-col lg:grid lg:grid-cols-2 gap-4">
+    <a
+      href="https://www.zapstickers.com.br"
+      target="_blank"
+      class="h-full flex"
+    >
+      <div
+        class="flex flex-col gap-y-2 group hover:bg-neutral-100 p-4 border-[1px] border-neutral-300 dark:border-[#18181b] bg-neutral-50/10 dark:bg-transparent relative transition-all duration-200 hover:scale-[1.025] cursor-pointer"
+      >
+        <div class="flex items-center gap-x-2">
+          <Image
+            src={ZapStickersIcon}
+            alt="Zap Stickers"
+            class={"rounded-md size-5"}
+          />
+          <h2
+            class="text-sm lg:text-base font-semibold text-black/85 dark:text-[#d1d5db] transition-colors duration-150"
+          >
+            Zap Stickers
+          </h2>
+          <div
+            class="absolute right-2 -bottom-2 text-xs bg-[#d9f5fd] px-2 rounded-md border-[1px] border-[#68c6ef]"
+          >
+            <p class="text-[#0063b8] font-semibold">Ongoing</p>
+          </div>
+        </div>
+        <p class="text-xs lg:text-sm dark:text-[#9ca3af]">
+          A WhatsApp sticker platform built as an SEO learning project, focused
+          on long-tail keywords, dynamic pages, and scalable indexing.
+        </p>
+      </div>
+    </a>
+    <a
+      href="https://github.com/matheusalisauska/alisauska"
+      target="_blank"
+      class="h-full flex"
+    >
+      <div
+        class="flex flex-col gap-y-2 group hover:bg-neutral-100 p-4 border-[1px] border-neutral-300 dark:border-[#18181b] bg-neutral-50/10 dark:bg-transparent relative transition-all duration-200 hover:scale-[1.025] cursor-pointer"
+      >
+        <div class="flex items-center gap-x-2">
+          <Image src={Favicon} alt="Favicon" class={"rounded-md size-5"} />
+          <h2
+            class="text-sm lg:text-base font-semibold text-black/85 dark:text-[#d1d5db] transition-colors duration-150"
+          >
+            alisauska.com
+          </h2>
+          <div
+            class="absolute right-2 -bottom-2 text-xs bg-green-200 px-2 rounded-md border-[1px] border-green-400"
+          >
+            <p class="text-green-900 font-semibold">Completed</p>
+          </div>
+        </div>
+        <p class="text-xs lg:text-sm dark:text-[#9ca3af]">
+          This is my personal website built with Astro.js.
+        </p>
+      </div>
+    </a>
     <div
       class="flex flex-col gap-y-2 group hover:bg-neutral-100 p-4 border-[1px] border-neutral-300 dark:border-[#18181b] bg-neutral-50/10 dark:bg-transparent relative transition-all duration-200 hover:scale-[1.025] cursor-pointer"
     >
@@ -36,19 +95,15 @@ posts = posts.sort(
           Office Boy
         </h2>
         <div
-          class="absolute right-2 -bottom-2 text-xs bg-[#d9f5fd] px-2 rounded-md border-[1px] border-[#68c6ef]"
+          class="absolute right-2 -bottom-2 text-xs bg-red-200 px-2 rounded-md border-[1px] border-red-400"
         >
-          <p class="text-[#0063b8] font-semibold">Developing</p>
+          <p class="text-red-700 font-semibold">Inactive</p>
         </div>
       </div>
       <p class="text-xs lg:text-sm dark:text-[#9ca3af]">
         Platform for accountants to request documents with deadlines and
         automated reminders.
       </p>
-      <Link
-        size={32}
-        className="size-3.5 lg:size-4 absolute top-6 -translate-y-1/2 right-4 hover:scale-105 dark:text-[#9ca3af]"
-      />
     </div>
   </div>
 </div>
