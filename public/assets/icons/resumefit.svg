@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="Resume Fit — Foco — símbolo para 16 a 24 px">
+  <title>Resume Fit — Foco — símbolo para 16 a 24 px</title>
+  <rect width="256" height="256" rx="48" fill="#1868DB"/>
+  <g fill="#FFFFFF" transform="translate(32 32) scale(.75)">
+    <path d="M32 240V48C32 30.33 46.33 16 64 16H224V64H80V112H192L144 160H80V240Z"/>
+    <path d="M176 160H224V208C224 225.67 209.67 240 192 240H128V192H176Z"/>
+  </g>
+</svg>

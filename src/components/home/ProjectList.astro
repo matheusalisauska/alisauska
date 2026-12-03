@@ -5,6 +5,7 @@ import Laptop from "public/assets/icons/laptop.svg";
 import OfficeBoyIcon from "public/assets/icons/officeboy.png";
 import Favicon from "public/favicon.svg";
 import FildropIcon from "public/assets/icons/filedrop.png";
+import ResumeFitIcon from "public/assets/icons/resumefit.svg";
 
 let posts = await getCollection("posts");
 
@@ -23,6 +24,33 @@ posts = posts.sort(
     <Image src={Laptop} alt="Post Icon" class="size-5" />
   </div>
   <div class="flex flex-col lg:grid lg:grid-cols-2 gap-4">
+    <a
+      href="https://www.resumefit.com.br"
+      target="_blank"
+      class="w-full h-full flex"
+    >
+      <div
+        class="flex w-full flex-col gap-y-2 group hover:bg-neutral-100 p-4 border-[1px] border-neutral-300 dark:border-[#18181b] bg-neutral-50/10 dark:bg-transparent relative transition-all duration-200 hover:scale-[1.025] cursor-pointer"
+      >
+        <div class="flex items-center gap-x-2">
+          <Image src={ResumeFitIcon} alt="Resume Fit" class={"rounded-md size-5"} />
+          <h2
+            class="text-sm lg:text-base font-semibold text-black/85 dark:text-[#d1d5db] transition-colors duration-150"
+          >
+            Resume Fit
+          </h2>
+          <div
+            class="absolute right-2 -bottom-2 text-xs bg-[#d9f5fd] px-2 rounded-md border-[1px] border-[#68c6ef]"
+          >
+            <p class="text-[#0063b8] font-semibold">Ongoing</p>
+          </div>
+        </div>
+        <p class="text-xs lg:text-sm dark:text-[#9ca3af]">
+          SaaS that compares your resume with a job description, showing which
+          requirements it covers and what to improve for each application.
+        </p>
+      </div>
+    </a>
     <div
       class="flex flex-col gap-y-2 group hover:bg-neutral-100 p-4 border-[1px] border-neutral-300 dark:border-[#18181b] bg-neutral-50/10 dark:bg-transparent relative transition-all duration-200 hover:scale-[1.025] cursor-pointer"
     >
