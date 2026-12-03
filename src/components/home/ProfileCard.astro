@@ -3,6 +3,7 @@ import Image from "astro/components/Image.astro";
 import ProfilePicture from "public/assets/profile.png";
 import Linkedin from "public/assets/icons/linkedin.svg";
 import Github from "public/assets/icons/github.svg";
+import Mail from "public/assets/icons/mail.svg";
 ---
 
 <div class="flex justify-between mt-8 mb-2 lg:mb-8">
@@ -13,7 +14,20 @@ import Github from "public/assets/icons/github.svg";
       class="object-cover size-11 rounded-full flex-shrink-0"
     />
     <div class="flex flex-col">
-      <p class="dark:text-white font-medium">Matheus Alisauska</p>
+      <div class="flex items-center gap-x-1.5">
+        <p class="dark:text-white font-medium">Matheus Alisauska</p>
+        <svg
+          viewBox="0 0 20 14"
+          class="w-[18px] h-auto rounded-[2px]"
+          role="img"
+          aria-label="Brasil"
+        >
+          <title>Brasil</title>
+          <rect width="20" height="14" fill="#009C3B" />
+          <path d="M10 1.5 18.5 7 10 12.5 1.5 7z" fill="#FFDF00" />
+          <circle cx="10" cy="7" r="3.2" fill="#002776" />
+        </svg>
+      </div>
       <div class="flex flex-row items-center gap-x-1">
         <p class="text-sm dark:text-[#9ca3af]">Software Engineer</p>
         <a href="https://www.linkedin.com/company/enlivenergia" target="_blank">
@@ -44,6 +58,17 @@ import Github from "public/assets/icons/github.svg";
       <Image
         src={Github}
         alt="Github"
+        class="size-[18px] dark:hover:brightness-0 dark:hover:invert"
+      />
+    </a>
+    <a
+      href="mailto:matheusalisauska@gmail.com"
+      title="matheusalisauska@gmail.com"
+      class="flex items-center underline dark:text-white"
+    >
+      <Image
+        src={Mail}
+        alt="Email"
         class="size-[18px] dark:hover:brightness-0 dark:hover:invert"
       />
     </a>
